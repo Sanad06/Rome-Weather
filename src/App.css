@@ -1,0 +1,71 @@
+@font-face {
+    font-family: Mozilla;
+    src: url("/public/fonts/MozillaH/static/MozillaHeadline_Condensed-Light.ttf");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: Mozilla;
+    src: url("/public/fonts/MozillaH/static/MozillaHeadline_Condensed-Regular.ttf");
+    font-weight: 500;
+}
+
+
+@font-face {
+    font-family: Mozilla;
+    src: url("/public/fonts/MozillaH/static/MozillaHeadline_Condensed-Medium.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Mozilla;
+    src: url("/public/fonts/MozillaH/static/MozillaHeadline_Condensed-Bold.ttf");
+    font-weight: 900;
+}
+body{
+    background-color: #0052d0;
+}
+
+.main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.CardContent{
+    background-color: rgba(28, 52, 91, 36%);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 6px 11px 5px rgba(0,0,0,0.25);
+    width: 100%;
+}
+.sopra{
+    display: flex;
+    justify-content: space-between;
+    align-items: first baseline;
+    text-align: right;
+    gap: 20px;
+    margin-right: 10px;
+}
+.sotto{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px;
+}
+.sotto-right{
+    text-align: right;
+}
+.minMax{
+    display: flex;
+    justify-self: space-between;
+    gap: 10px;
+    margin-top: 15px;
+    text-align: center;
+    width: 100%;
+}
+.tx{
+    font-size: 16px !important;
+}
+

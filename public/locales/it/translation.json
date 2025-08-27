@@ -1,0 +1,26 @@
+{
+    "clear sky": "Soleggiato",
+    "few clouds": "Parzialmente nuvoloso",
+    "scattered clouds": "Nuvole sparse",
+    "broken clouds": "Nuvoloso",
+    "shower rain": "Pioggia moderata",
+    "rain": "Pioggia",
+    "thunderstorm": "Temporale",
+    "snow": "Neve",
+    "mist": "Foschia",
+    "overcast clouds": "Cielo coperto",
+
+    "Florence": "Firenze",
+    "Genoa": "Genova",
+    "Mantua": "Mantova",
+    "Milan": "Milano",
+    "Naples": "Napoli",
+    "Padua": "Padova",
+    "Rome": "Roma",
+    "Turin": "Torino",
+    "Venice": "Venezia",
+    "Guidonnia Montecelio": "Guidonia Montecelio",
+
+    "Minimum": "Minimo",
+    "Maximum": "Massimo"
+}
